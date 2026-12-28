@@ -1,12 +1,7 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:7f52ff&height=200&section=header&text=Aryan%20Tiwari&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20Full-Stack%20%26%20Android%20Developer%20%E2%80%A2%20Open%20Source&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Aryan Tiwari Header" />
-
-<!-- Animated Typing SVG -->
-<a href="https://github.com/aryanrajtiwari47-cell">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=640&lines=Building+end-to-end+ML+%26+data+pipelines;Real-time+Computer+Vision+%26+Edge+AI;Full-Stack+Web+%26+REST+API+engineering;Multi-module+Android+%26+Android+Auto+apps;Contributing+to+OpenVINO+%26+C2SI" alt="Typing SVG" />
-</a>
+<!-- Custom Animated Header Banner -->
+<img src="./header.svg" width="100%" alt="Aryan Tiwari - AI/ML Engineer, Full-Stack & Android Developer" />
 
 <br/>
 
@@ -23,7 +18,7 @@
 ### What I Build
 
 - **Data & ML Systems** — Automated ETL pipelines, Pydantic validation & quarantine workflows, demand forecasting, and LLM-powered analytics backed by tested FastAPI services.
-- **Full-Stack Web & APIs** — Responsive frontends (HTML/CSS/JS, TypeScript, Tailwind CSS, GSAP animations, Streamlit & Plotly dashboards) connected to clean REST backends (FastAPI, Node.js, SQLite, Docker).
+- **Full-Stack Web & APIs** — Responsive frontends (HTML/CSS/JS, TypeScript, React, Tailwind CSS, GSAP animations, Streamlit & Plotly dashboards) connected to clean REST backends (FastAPI, Node.js, SQLite, Docker).
 - **Computer Vision & Edge AI** — Real-time multi-threaded OpenCV & MediaPipe pipelines and on-device inference tooling.
 - **Android & Android Auto** — Multi-module Jetpack Compose apps with 3D MapLibre HUDs, 50 Hz IMU telemetry, and ML Kit driver monitoring.
 
@@ -72,7 +67,6 @@
 
 <div align="center">
 
-<!-- Animated Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f52ff,50:2563eb,100:0f172a&height=120&section=footer&animation=fadeIn" width="100%" alt="Footer Wave" />
+*Always shipping, testing, and learning — open to AI/ML, full-stack, and open-source collaborations.*
 
 </div>
