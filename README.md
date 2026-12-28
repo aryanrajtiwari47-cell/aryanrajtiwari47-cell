@@ -1,10 +1,14 @@
 <div align="center">
 
-# Aryan Tiwari
+<!-- Animated Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:7f52ff&height=200&section=header&text=Aryan%20Tiwari&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20Full-Stack%20%26%20Android%20Developer%20%E2%80%A2%20Open%20Source&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Aryan Tiwari Header" />
 
-**AI / ML Engineer · Full-Stack & Android Developer · Open Source Contributor**
+<!-- Animated Typing SVG -->
+<a href="https://github.com/aryanrajtiwari47-cell">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=640&lines=Building+end-to-end+ML+%26+data+pipelines;Real-time+Computer+Vision+%26+Edge+AI;Full-Stack+Web+%26+REST+API+engineering;Multi-module+Android+%26+Android+Auto+apps;Contributing+to+OpenVINO+%26+C2SI" alt="Typing SVG" />
+</a>
 
-*Building end-to-end ML pipelines, real-time computer vision systems, and multi-module Android apps.*
+<br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-aryanrajtiwari47--cell-181717?style=for-the-badge&logo=github)](https://github.com/aryanrajtiwari47-cell)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
@@ -18,9 +22,10 @@
 
 ### What I Build
 
-- **Data & ML Systems** — Automated ETL pipelines, validation/quarantine workflows, demand forecasting, and LLM-powered analytics backed by tested FastAPI services.
+- **Data & ML Systems** — Automated ETL pipelines, Pydantic validation & quarantine workflows, demand forecasting, and LLM-powered analytics backed by tested FastAPI services.
+- **Full-Stack Web & APIs** — Responsive frontends (HTML/CSS/JS, TypeScript, Tailwind CSS, GSAP animations, Streamlit & Plotly dashboards) connected to clean REST backends (FastAPI, Node.js, SQLite, Docker).
 - **Computer Vision & Edge AI** — Real-time multi-threaded OpenCV & MediaPipe pipelines and on-device inference tooling.
-- **Android & Android Auto** — Multi-module Jetpack Compose apps with 3D HUDs, IMU telemetry, and ML Kit driver monitoring.
+- **Android & Android Auto** — Multi-module Jetpack Compose apps with 3D MapLibre HUDs, 50 Hz IMU telemetry, and ML Kit driver monitoring.
 
 ---
 
@@ -41,31 +46,33 @@
 | [**DataPulse-AI**](https://github.com/aryanrajtiwari47-cell/DataPulse-AI) | Data Engineering & ML | Automated CSV ETL with Pydantic v2 validation & quarantine, SQLite KPIs, `RandomForestRegressor` demand forecasting (5-fold CV, R² = 0.88), FastAPI + Streamlit/Plotly dashboard, Gemini executive insights, and 38 `pytest` tests. |
 | [**HoneyPulse-AI**](https://github.com/aryanrajtiwari47-cell/HoneyPulse-AI) | AI / ML for Security | Honeypot-to-Threat-Intelligence pipeline combining hybrid ML anomaly detection and LLM-assisted attack analysis with an interactive Streamlit dashboard. |
 | **Air-Draw-Studio** | Computer Vision | Multi-threaded OpenCV `4.x` + MediaPipe hand-tracking virtual whiteboard, gesture canvas, and presentation suite. |
-| **HearWay** | Android & FastAPI | Multi-module Android (`:core`, `:app`, `:auto` Android Auto) highway safety co-pilot with Jetpack Compose, MapLibre 3D HUD, 50 Hz IMU telemetry, ML Kit DMS, and FastAPI backend. |
+| **HearWay** | Android & FastAPI | Multi-module Android (`:core`, `:app`, `:auto` Android Auto) highway safety co-pilot with Jetpack Compose, MapLibre 3D HUD, 50 Hz IMU telemetry, ML Kit DMS, and FastAPI backend deployed on Render. |
 
 ---
 
 ### Tech Stack
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white)
+<div align="center">
 
-**ML, Data & Vision**
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)
-![Pydantic v2](https://img.shields.io/badge/Pydantic%20v2-E92063?style=flat-square&logo=pydantic&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=google&logoColor=white)
+![Frontend, Backend, ML & Mobile Stack](https://skillicons.dev/icons?i=py,kotlin,cpp,ts,js,html,css,tailwind,react,fastapi,nodejs,sqlite,docker,git,githubactions,linux,androidstudio,vscode&perline=9)
 
-**Backend, Mobile & Tooling**
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+</div>
+
+<br/>
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend & UI** | HTML5 · CSS3 · JavaScript · TypeScript · React · Tailwind CSS · GSAP · Streamlit · Plotly · Jetpack Compose · Material 3 |
+| **Backend & APIs** | FastAPI · Uvicorn · Node.js · REST APIs · Pydantic v2 · SQLite · Render · JSON / Webhooks |
+| **ML, Data & Vision** | scikit-learn · Pandas · NumPy · OpenCV · MediaPipe · TensorFlow / Keras · ML Kit · Gemini API |
+| **Mobile & Hardware** | Kotlin · Android Auto (`androidx.car.app`) · Room SQLite · Retrofit · MapLibre · CameraX · IMU Telemetry |
+| **Testing & Tooling** | `pytest` · HTTPX `TestClient` · JUnit · Ruff · `uv` · Docker · Git · GitHub Actions · VS Code · Android Studio |
+
+---
+
+<div align="center">
+
+<!-- Animated Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f52ff,50:2563eb,100:0f172a&height=120&section=footer&animation=fadeIn" width="100%" alt="Footer Wave" />
+
+</div>
